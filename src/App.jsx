@@ -1,3 +1,4 @@
+
 import React from 'react';
 import { useEffect, useMemo, useState } from 'react';
 import { Flower2, Heart, Sprout, RotateCcw, Wallet, TrendingUp, CalendarDays, CheckCircle2 } from 'lucide-react';
@@ -193,6 +194,7 @@ export default function App() {
         <div className="footer-flower">🌸</div>
         <p>Small savings. Soft beginnings. Beautiful things ahead.</p>
         <span>Made with care for your 2027 journey · Sakura Savings</span>
+        <span className="creator-signature">Made with ♡ by Stacey Lynn Urbano</span>
       </footer>
 
       {showReset && (
