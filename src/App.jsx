@@ -89,9 +89,9 @@ export default function App() {
       <div className="petal petal-one" />
       <div className="petal petal-two" />
       <header className="topbar">
-        <a className="brand" href="#" aria-label="Wilunee Savings home">
+        <a className="brand" href="#" aria-label="Sakura Savings home">
           <span className="brand-icon"><Flower2 size={22} /></span>
-          <span>Wilunee <b>Savings</b></span>
+          <span>Savings</span>
         </a>
         <span className="year-pill"><CalendarDays size={15} /> 2027 challenge</span>
       </header>
