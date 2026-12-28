@@ -1,0 +1,16 @@
+{
+  "name": "Sakura Savings",
+  "short_name": "Sakura",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fbf8f3",
+  "theme_color": "#f8e8ec",
+  "icons": [
+    {
+      "src": "/sakura.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
