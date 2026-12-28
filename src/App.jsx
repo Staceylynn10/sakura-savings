@@ -89,9 +89,9 @@ export default function App() {
       <div className="petal petal-one" />
       <div className="petal petal-two" />
       <header className="topbar">
-        <a className="brand" href="#" aria-label="Sakura Savings home">
+        <a className="brand" href="#" aria-label="Wilunee Savings home">
           <span className="brand-icon"><Flower2 size={22} /></span>
-          <span>Sakura <b>Savings</b></span>
+          <span>Wilunee <b>Savings</b></span>
         </a>
         <span className="year-pill"><CalendarDays size={15} /> 2027 challenge</span>
       </header>
@@ -194,7 +194,7 @@ export default function App() {
         <div className="footer-flower">🌸</div>
         <p>Small savings. Soft beginnings. Beautiful things ahead.</p>
         <span>Made with care for your 2027 journey · Sakura Savings</span>
-        <span className="creator-signature">Made with ♡ by Stacey Lynn Urbano</span>
+        <span className="creator-signature">- Stacey Lynn Urbano ♡</span>
       </footer>
 
       {showReset && (
