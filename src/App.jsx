@@ -1,3 +1,4 @@
+import React from 'react';
 import { useEffect, useMemo, useState } from 'react';
 import { Flower2, Heart, Sprout, RotateCcw, Wallet, TrendingUp, CalendarDays, CheckCircle2 } from 'lucide-react';
 
